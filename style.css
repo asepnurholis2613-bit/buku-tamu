@@ -1,0 +1,133 @@
+/* =========================
+   FORM BUKU TAMU
+========================= */
+
+.guestbook-section{
+  padding:60px 20px;
+  background:#f4f7fb;
+  min-height:100vh;
+}
+
+.guestbook-container{
+  max-width:700px;
+  margin:auto;
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.guestbook-title{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.guestbook-title h2{
+  font-size:32px;
+  color:#222;
+  margin-bottom:10px;
+}
+
+.guestbook-title p{
+  color:#666;
+  font-size:15px;
+}
+
+.guestbook-form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  margin-bottom:8px;
+  font-weight:600;
+  color:#333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:12px;
+  font-size:15px;
+  outline:none;
+  transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+  border-color:#007bff;
+  box-shadow:0 0 10px rgba(0,123,255,0.2);
+}
+
+.radio-group{
+  display:flex;
+  gap:20px;
+  margin-top:5px;
+}
+
+.radio-group label{
+  font-weight:500;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.form-button{
+  display:flex;
+  gap:15px;
+  margin-top:10px;
+}
+
+.form-button button{
+  flex:1;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.form-button button[type="submit"]{
+  background:#007bff;
+  color:#fff;
+}
+
+.form-button button[type="submit"]:hover{
+  background:#0056cc;
+}
+
+.reset-btn{
+  background:#e0e0e0;
+  color:#333;
+}
+
+.reset-btn:hover{
+  background:#cfcfcf;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .guestbook-container{
+    padding:25px;
+  }
+
+  .guestbook-title h2{
+    font-size:26px;
+  }
+
+  .form-button{
+    flex-direction:column;
+  }
+}
